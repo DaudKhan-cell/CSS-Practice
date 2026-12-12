@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .layout{
+            min-height: 100vh;
+            display: flex;
+            
+        }
+        
+        .sidebar {
+            width: 250px;
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
+        .content {
+            flex: 1;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+
+    <aside class="sidebar">
+        <h2>Dashboard</h2>
+        <p>Home</p>
+        <p>Users</p>
+        <p>Settings</p>
+    </aside>
+
+    <main class="content">
+        <h1>Welcome!</h1>
+        <p>This is your dashboard.</p>
+    </main>
+
+</div>
+</body>
+</html>
